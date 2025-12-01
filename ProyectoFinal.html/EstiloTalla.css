@@ -1,0 +1,117 @@
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f7f7;
+    color: #333;
+}
+
+
+.header {
+    background: #111;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    height: 55px;
+    border-radius: 6px;
+}
+
+.header h1 {
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #ff4f81;
+}
+
+
+.contenedor {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+
+.size-table {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.size-table thead {
+    background: #ff4f81;
+    color: white;
+}
+
+.size-table th, .size-table td {
+    padding: 14px;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.size-table tr:last-child td {
+    border-bottom: none;
+}
+
+.size-table tbody tr:hover {
+    background: #ffe4ee;
+}
+
+
+h3 {
+    margin-top: 40px;
+    font-size: 24px;
+    color: #444;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+footer .redes a {
+    color: #ff4f81;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+footer .redes a:hover {
+    color: white;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quejas - ZAPATOSMARS</title>
+    <link rel="stylesheet" href="stily.css">
+</head>
+
+<header class="header">
+    <div class="logo-container">
+        <img src="Imagen de WhatsApp 2025-11-27 a las 11.00.43_313b2506.jpg" class="logo" alt="ZAPATOSMARS">
+        <h1>ZAPATOSMARS</h1>
+    </div>
+
+    <nav class="nav">
+        <a href="Proyectofinal.html">Inicio</a>
+    </nav>
+</header>
+
+<body>
+
+<div class="contenedor-quejas">
+    <h2>¿Tienes una queja o sugerencia?</h2>
+    <p style="text-align:center; margin-bottom:20px;">Tu opinión es muy importante para mejorar nuestro servicio.</p>
+
+    <form id="quejasForm">
+        <label>Nombre:</label>
+        <input type="text" id="nombre" required>
+
+        <label>Correo :</label>
+        <input type="text" id="correo" required>
+
+        <label>Tipo de queja:</label>
+        <select id="tipo" required>
+            <option value="">Selecciona una opción</option>
+            <option>Producto defectuoso</option>
+            <option>Mala atención</option>
+            <option>Entrega tardía</option>
+            <option>Sitio web / pago</option>
+            <option>Otro</option>
+        </select>
+
+        <label>Descripción de la queja:</label>
+        <textarea id="descripcion" placeholder="Describe lo que sucedió..." required></textarea>
+
+
+        <button class="btn-enviar" type="submit">Enviar queja</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2025 ZAPATOSMARS - Todos los derechos reservados</p>
+    <div class="redes">
+        <a href="https://www.facebook.com/share/1aJjrqrorX/?mibextid=wwXIfr">Facebook</a>
+        <a href="https://www.instagram.com/zapa.tosmars?igsh=YXlyaTdyZ2FzZHE%3D&utm_source=qr">Instagram</a>
+        <a href="https://www.tiktok.com/@zapatosmars7?_r=1&_t=ZS-91kpdJAaWg9">TikTok</a>
+    </div>
+</footer>
+
+<script>
+    const form = document.getElementById("quejasForm");
+
+    form.addEventListener("submit", function(e){
+        e.preventDefault();
+        form.reset(); 
+    });
+</script>
+
+</body>
+</html>
